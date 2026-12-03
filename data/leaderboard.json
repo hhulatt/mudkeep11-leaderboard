@@ -15,16 +15,16 @@
     20
   ],
   "boardSize": 25,
-  "totalWagered": 661.73,
-  "playerCount": 7,
-  "cacheUpdatedAt": "2026-12-02 20:59:15",
-  "updatedAt": "2026-12-02T20:59:15.843Z",
+  "totalWagered": 709.49,
+  "playerCount": 8,
+  "cacheUpdatedAt": "2026-12-03 21:59:41",
+  "updatedAt": "2026-12-03T21:59:41.717Z",
   "entries": [
     {
       "rank": 1,
       "masked": "rainrain01",
       "hash": "1b4580dffe2a9961",
-      "wagered": 225.71,
+      "wagered": 239.02,
       "prize": 100
     },
     {
@@ -38,7 +38,7 @@
       "rank": 3,
       "masked": "e2xs",
       "hash": "5896e236f87ab5ce",
-      "wagered": 132.44,
+      "wagered": 132.56,
       "prize": 40
     },
     {
@@ -50,20 +50,27 @@
     },
     {
       "rank": 5,
-      "masked": "Mudalarian",
-      "hash": "95a2447c71cf2364",
-      "wagered": 34.4,
+      "masked": "Dubcounty",
+      "hash": "1674feba91bd8895",
+      "wagered": 62.26,
       "prize": 20
     },
     {
       "rank": 6,
-      "masked": "Dubcounty",
-      "hash": "1674feba91bd8895",
-      "wagered": 29.66,
+      "masked": "Mudalarian",
+      "hash": "95a2447c71cf2364",
+      "wagered": 35.72,
       "prize": 0
     },
     {
       "rank": 7,
+      "masked": "Dinfar2003",
+      "hash": "8e4bb5e0aa1ab13e",
+      "wagered": 0.41,
+      "prize": 0
+    },
+    {
+      "rank": 8,
       "masked": "kruntul",
       "hash": "cc5cd02ba823a8b0",
       "wagered": 0.08,
