@@ -15,10 +15,10 @@
     20
   ],
   "boardSize": 25,
-  "totalWagered": 1831.59,
-  "playerCount": 9,
-  "cacheUpdatedAt": "2026-12-10 11:07:25",
-  "updatedAt": "2026-12-10T11:07:25.483Z",
+  "totalWagered": 1868.52,
+  "playerCount": 10,
+  "cacheUpdatedAt": "2026-12-10 13:56:00",
+  "updatedAt": "2026-12-10T13:56:00.417Z",
   "entries": [
     {
       "rank": 1,
@@ -43,41 +43,48 @@
     },
     {
       "rank": 4,
-      "masked": "Phunkyshotz",
-      "hash": "218a432987c29fc7",
-      "wagered": 173.48,
+      "masked": "e2xs",
+      "hash": "5896e236f87ab5ce",
+      "wagered": 200.56,
       "prize": 30
     },
     {
       "rank": 5,
-      "masked": "e2xs",
-      "hash": "5896e236f87ab5ce",
-      "wagered": 172.91,
+      "masked": "Phunkyshotz",
+      "hash": "218a432987c29fc7",
+      "wagered": 173.48,
       "prize": 20
     },
     {
       "rank": 6,
       "masked": "Mudalarian",
       "hash": "95a2447c71cf2364",
-      "wagered": 136.06,
+      "wagered": 139.89,
       "prize": 0
     },
     {
       "rank": 7,
+      "masked": "RKking711",
+      "hash": "5e788a0939a8f60a",
+      "wagered": 5.46,
+      "prize": 0
+    },
+    {
+      "rank": 8,
       "masked": "CKEM",
       "hash": "1fbf10591da04133",
       "wagered": 2.61,
       "prize": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "masked": "Dinfar2003",
       "hash": "8e4bb5e0aa1ab13e",
       "wagered": 0.52,
       "prize": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "masked": "kruntul",
       "hash": "cc5cd02ba823a8b0",
       "wagered": 0.08,
