@@ -15,16 +15,16 @@
     20
   ],
   "boardSize": 25,
-  "totalWagered": 2482.46,
+  "totalWagered": 2492.32,
   "playerCount": 11,
-  "cacheUpdatedAt": "2026-12-12 14:19:42",
-  "updatedAt": "2026-12-12T14:19:42.192Z",
+  "cacheUpdatedAt": "2026-12-13 09:54:44",
+  "updatedAt": "2026-12-13T09:54:44.916Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Dubcounty",
       "hash": "1674feba91bd8895",
-      "wagered": 1264.4,
+      "wagered": 1273.95,
       "prize": 100
     },
     {
@@ -38,7 +38,7 @@
       "rank": 3,
       "masked": "rainrain01",
       "hash": "1b4580dffe2a9961",
-      "wagered": 281.06,
+      "wagered": 281.24,
       "prize": 40
     },
     {
@@ -59,7 +59,7 @@
       "rank": 6,
       "masked": "Mudalarian",
       "hash": "95a2447c71cf2364",
-      "wagered": 139.89,
+      "wagered": 140.01,
       "prize": 0
     },
     {
