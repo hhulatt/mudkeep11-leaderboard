@@ -15,10 +15,10 @@
     20
   ],
   "boardSize": 25,
-  "totalWagered": 3613.25,
+  "totalWagered": 3613.35,
   "playerCount": 11,
-  "cacheUpdatedAt": "2026-12-20 04:27:57",
-  "updatedAt": "2026-12-20T04:27:57.303Z",
+  "cacheUpdatedAt": "2026-12-21 01:52:04",
+  "updatedAt": "2026-12-21T01:52:04.808Z",
   "entries": [
     {
       "rank": 1,
@@ -59,7 +59,7 @@
       "rank": 6,
       "masked": "Mudalarian",
       "hash": "95a2447c71cf2364",
-      "wagered": 140.01,
+      "wagered": 140.11,
       "prize": 0
     },
     {
